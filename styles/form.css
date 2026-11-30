@@ -1,0 +1,189 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f4f7f5;
+    color: #263238;
+}
+
+header {
+    background-color: #264653;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+header h1 {
+    margin: 0;
+}
+
+main {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+form {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #0000001f;
+}
+
+fieldset {
+    border: 1px solid #cbd5d1;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+legend {
+    font-weight: bold;
+    color: #264653;
+    padding: 0 0.5rem;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 0.8rem 0 0.4rem;
+}
+
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #aab8b3;
+    border-radius: 5px;
+    font: inherit;
+    background-color: white;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #2a9d8f;
+    outline-offset: 2px;
+}
+
+.field-description {
+    font-size: 0.9rem;
+    margin-top: 0.3rem;
+}
+
+.rating-options {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.3rem;
+    flex-wrap: wrap;
+}
+
+.rating-options label {
+    text-align: center;
+    cursor: pointer;
+    margin: 0.5rem 0;
+}
+
+.rating-options input {
+    display: block;
+    margin: 0 auto 0.3rem;
+}
+
+.rating-options span:first-of-type {
+    color: #e9a800;
+    font-size: 1.2rem;
+    letter-spacing: 0.05rem;
+}
+
+.rating-number {
+    display: block;
+    font-size: 0.8rem;
+    color: #263238;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    font-weight: normal;
+    margin: 0.9rem 0;
+}
+
+.checkbox-label input {
+    width: 18px;
+    height: 18px;
+    accent-color: #2a9d8f;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 1rem;
+    background-color: #264653;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #2a9d8f;
+}
+
+.confirmation {
+    background-color: white;
+    text-align: center;
+    padding: 2rem 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #0000001f;
+}
+
+.confirmation h2 {
+    color: #264653;
+}
+
+.review-count {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #2a9d8f;
+    margin-top: 1.5rem;
+}
+
+footer {
+    background-color: #264653;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+footer p {
+    margin: 0.5rem;
+}
+
+
+
+
+@media screen and (min-width: 600px) {
+    main {
+        padding: 1.5rem;
+    }
+
+    form {
+        padding: 2rem;
+    }
+
+    .rating-options {
+        justify-content: space-around;
+    }
+}
