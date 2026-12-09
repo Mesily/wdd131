@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover lesser-known destinations, natural attractions and heritage sites across Nigeria with ExploreNaija.">
+    <meta name="author" content="Mercy Ani">
+    <title>Hidden Gems | ExploreNaija</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/site.css">
+    <link rel="stylesheet" href="styles/places.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+
+         
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="">
+                <span>ExploreNaija</span>
+            </a>
+
+         
+            <button id="menu-button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="main-nav">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <nav id="main-nav" aria-label="Main navigation">
+
+                <a href="index.html">Home</a>
+
+                <a href="places.html" class="active" aria-current="page">
+                    Hidden Gems
+                </a>
+
+                <a href="culture.html">Food &amp; Culture</a>
+
+                <form id="search-form" class="search-form" role="search">
+
+                    <label for="site-search" class="visually-hidden">
+                        Search ExploreNaija
+                    </label>
+
+                    <input
+                        type="search"
+                        id="site-search"
+                        name="search"
+                        placeholder="Search..."
+                        autocomplete="off"
+                        required>
+
+                    <button type="submit" aria-label="Search">
+                        <span class="search-text">Search</span>
+                        <span class="search-icon" aria-hidden="true">⌕</span>
+                    </button>
+
+                </form>
+
+            </nav>
+
+        </div>
+    </header>
+
+  
+    <section id="search-results" class="search-results" aria-live="polite" hidden>
+    </section>
+
+
+    <main>
+        <section class="page-intro">
+
+            <p class="eyebrow">EXPLORE BEYOND THE ORDINARY</p>
+
+            <h1>Nigeria's Hidden Gems</h1>
+
+            <p>
+                Beyond Nigeria's familiar attractions are beautiful
+                destinations, natural wonders and heritage sites waiting
+                to be discovered. Explore the places that reveal another
+                side of Nigeria.
+            </p>
+
+        </section>
+
+        <section class="places-section" id="hidden-gems">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">PLACES TO DISCOVER</p>
+
+                <h2>Explore Nigeria's Hidden Treasures</h2>
+
+                <p>
+                    From waterfalls and caves to beaches, mountains and
+                    warm springs, discover remarkable places across Nigeria.
+                </p>
+
+            </div>
+
+            <div class="destination-cards" id="destination-cards">
+
+                <!-- NDIBE BEACH -->
+                <article class="destination-card" id="ndibe-beach"
+                    data-category="destination"
+                    data-search-terms="Ndibe Beach Afikpo Ebonyi beach nature southeastern Nigeria">
+
+                    <img
+                        src="images/ndibe-beach.jpg"
+                        alt="Ndibe Beach in Afikpo, Ebonyi State"
+                        loading="lazy">
+
+                    <div class="destination-content">
+
+                        <p class="location">Afikpo, Ebonyi State</p>
+
+                        <h3>Ndibe Beach</h3>
+
+                        <p>
+                            Located in Afikpo, Ndibe Beach offers a
+                            natural riverside setting for visitors
+                            interested in exploring the beauty of
+                            Ebonyi State.
+                        </p>
+
+                        <span class="destination-type">Beach &amp; Nature</span>
+
+                        <details class="destination-details">
+                            <summary>Learn More</summary>
+
+                            <p>
+                                Ndibe Beach is a local attraction along
+                                the Cross River. Its natural surroundings
+                                provide opportunities to enjoy the
+                                riverside scenery, relax and experience
+                                the local environment.
+                            </p>
+
+                            <p>
+                                Visitors should respect the river,
+                                follow local safety guidance and avoid
+                                swimming in unfamiliar or unsafe areas.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <!-- AWHUM WATERFALL -->
+                <article class="destination-card" id="awhum-waterfall"
+                    data-category="destination"
+                    data-search-terms="Awhum Waterfall Udi Enugu waterfall nature southeastern Nigeria">
+
+                    <img
+                        src="images/awhum.jpg"
+                        alt="Awhum Waterfall in Enugu State"
+                        loading="lazy">
+
+                    <div class="destination-content">
+
+                        <p class="location">Awhum, Enugu State</p>
+
+                        <h3>Awhum Waterfall</h3>
+
+                        <p>
+                            Awhum Waterfall is a natural attraction
+                            known for its flowing water, rocky landscape
+                            and peaceful surroundings.
+                        </p>
+
+                        <span class="destination-type">Waterfall &amp; Nature</span>
+
+                        <details class="destination-details">
+                            <summary>Learn More</summary>
+
+                            <p>
+                                The waterfall is located in Awhum,
+                                near the town of Udi in Enugu State.
+                                The surrounding area includes a
+                                monastery and natural rock formations.
+                            </p>
+
+                            <p>
+                                Visitors can appreciate the scenery,
+                                explore the surroundings and learn
+                                about the area's religious and local
+                                significance.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <!-- OGBUNIKE CAVE -->
+                <article class="destination-card" id="ogbunike-cave"
+                    data-category="destination"
+                    data-search-terms="Ogbunike Cave Ogbunike Anambra cave heritage southeastern Nigeria">
+
+                    <img
+                        src="images/ogbunike.jpg"
+                        alt="Ogbunike Cave in Anambra State"
+                        loading="lazy">
+
+                    <div class="destination-content">
+
+                        <p class="location">Ogbunike, Anambra State</p>
+
+                        <h3>Ogbunike Cave</h3>
+
+                        <p>
+                            Ogbunike Cave is a natural and cultural
+                            heritage site associated with local
+                            traditions, history and impressive
+                            underground formations.
+                        </p>
+
+                        <span class="destination-type">Cave &amp; Heritage</span>
+
+                        <details class="destination-details">
+                            <summary>Learn More</summary>
+
+                            <p>
+                                The cave system includes several
+                                chambers and streams. It holds cultural
+                                importance for the local community and
+                                is recognised as a significant heritage
+                                attraction.
+                            </p>
+
+                            <p>
+                                Visitors should follow local customs,
+                                use designated paths and respect the
+                                natural environment.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <!-- Erin Ijesha WATERFALLS -->
+                <article class="destination-card additional-destination" id="olumirin-waterfalls"
+                    data-category="destination"
+                    data-search-terms="Olumirin Erin Ijesha Waterfalls Osun State waterfall southwestern Nigeria">
+
+                    <img
+                        src="images/erin-ijesha.jpg"
+                        alt="Olumirin Waterfalls at Erin Ijesha in Osun State"
+                        loading="lazy">
+
+                    <div class="destination-content">
+
+                        <p class="location">Erin Ijesha, Osun State</p>
+
+                        <h3>Olumirin Waterfalls</h3>
+
+                        <p>
+                            Olumirin Waterfalls is a beautiful natural
+                            attraction featuring multiple levels of
+                            cascading water surrounded by greenery.
+                        </p>
+
+                        <span class="destination-type">Waterfall &amp; Adventure</span>
+
+                        <details class="destination-details">
+                            <summary>Learn More</summary>
+
+                            <p>
+                                The waterfalls are located in Erin
+                                Ijesha, Osun State. The different levels
+                                create scenic viewpoints and make the
+                                area popular with visitors interested
+                                in nature and outdoor exploration.
+                            </p>
+
+                            <p>
+                                Visitors should wear suitable footwear
+                                and take care on wet and slippery paths.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <!-- OBUDU MOUNTAIN RESORT -->
+                <article class="destination-card additional-destination" id="obudu-mountain-resort"
+                    data-category="destination"
+                    data-search-terms="Obudu Mountain Resort Obudu Cross River mountains nature southeastern Nigeria">
+
+                    <img
+                        src="images/obudu.jpg"
+                        alt="Mountain landscape at Obudu Mountain Resort in Cross River State"
+                        loading="lazy">
+
+                    <div class="destination-content">
+
+                        <p class="location">Obudu, Cross River State</p>
+
+                        <h3>Obudu Mountain Resort</h3>
+
+                        <p>
+                            Set in the highlands of Cross River State,
+                            Obudu Mountain Resort is known for its
+                            mountain scenery, cool climate and
+                            beautiful landscapes.
+                        </p>
+
+                        <span class="destination-type">Mountains &amp; Nature</span>
+
+                        <details class="destination-details">
+                            <summary>Learn More</summary>
+
+                            <p>
+                                The resort is situated on the Obudu
+                                Plateau. Its highland setting offers
+                                panoramic views, opportunities for
+                                sightseeing and access to surrounding
+                                natural attractions.
+                            </p>
+
+                            <p>
+                                Visitors can enjoy the scenery,
+                                photography and outdoor activities.
+                                It is advisable to check current
+                                accommodation and access arrangements
+                                before travelling.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <!-- YANKARI NATIONAL PARK -->
+                <article class="destination-card additional-destination" id="yankari-national-park"
+                    data-category="destination"
+                    data-search-terms="Yankari National Park Bauchi wildlife Wikki Warm Springs northeastern Nigeria">
+
+                    <img
+                        src="images/yankari.jpg"
+                        alt="Natural landscape at Yankari National Park in Bauchi State"
+                        loading="lazy">
+
+                    <div class="destination-content">
+
+                        <p class="location">Bauchi State</p>
+
+                        <h3>Yankari National Park</h3>
+
+                        <p>
+                            Yankari National Park is a major wildlife
+                            and nature destination known for its
+                            savannah landscape, wildlife and natural
+                            warm springs.
+                        </p>
+
+                        <span class="destination-type">Wildlife &amp; Nature</span>
+
+                        <details class="destination-details">
+                            <summary>Learn More</summary>
+
+                            <p>
+                                The park is home to a variety of
+                                wildlife and is an important natural
+                                conservation area. One of its best-known
+                                attractions is the Wikki Warm Springs.
+                            </p>
+
+                            <p>
+                                Visitors can explore the natural
+                                environment and learn about wildlife
+                                conservation. Park rules and guidance
+                                should always be followed.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <!-- Ikogosi Warm Springs -->
+                <article class="destination-card additional-destination" id="ikogosi-warm-springs"
+                    data-category="destination"
+                    data-search-terms="Ikogosi Warm Springs Ekiti State warm cold spring southwestern Nigeria">
+
+                    <img
+                        src="images/ikogosi.jpg"
+                        alt="Ikogosi Warm Springs in Ekiti State"
+                        loading="lazy">
+
+                    <div class="destination-content">
+
+                        <p class="location">Ikogosi, Ekiti State</p>
+
+                        <h3>Ikogosi Warm Springs</h3>
+
+                        <p>
+                            Ikogosi is famous for its natural warm
+                            spring and the nearby cold spring, which
+                            meet at a confluence.
+                        </p>
+
+                        <span class="destination-type">Natural Springs</span>
+
+                        <details class="destination-details">
+                            <summary>Learn More</summary>
+
+                            <p>
+                                The meeting of warm and cold water
+                                streams makes Ikogosi a distinctive
+                                natural attraction in Ekiti State.
+                                The surrounding landscape provides
+                                a peaceful setting for sightseeing.
+                            </p>
+
+                            <p>
+                                Visitors can learn about the natural
+                                springs, enjoy the scenery and explore
+                                the surrounding area.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <!-- GURARA Falls   -->
+                <article class="destination-card additional-destination" id="gurara-falls"
+                    data-category="destination"
+                    data-search-terms="Gurara Falls Niger State waterfall North Central Nigeria">
+
+                    <img
+                        src="images/gurara.jpg"
+                        alt="Gurara Falls in Niger State"
+                        loading="lazy">
+
+                    <div class="destination-content">
+
+                        <p class="location">Gurara, Niger State</p>
+
+                        <h3>Gurara Falls</h3>
+
+                        <p>
+                            Gurara Falls is a striking waterfall
+                            surrounded by natural rock formations
+                            and vegetation in Niger State.
+                        </p>
+
+                        <span class="destination-type">Waterfall &amp; Nature</span>
+
+                        <details class="destination-details">
+                            <summary>Learn More</summary>
+
+                            <p>
+                                The waterfall is located along the
+                                Gurara River. Its impressive cascade
+                                and surrounding landscape make it
+                                a notable attraction in North-Central
+                                Nigeria.
+                            </p>
+
+                            <p>
+                                Visitors can enjoy the scenery and
+                                photography while observing local
+                                safety guidance, particularly during
+                                periods of heavy rainfall.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <!-- NGWO PINE FOREST -->
+                <article class="destination-card additional-destination" id="ngwo-pine-forest"
+                    data-category="destination"
+                    data-search-terms="Ngwo Pine Forest Enugu Udi cave waterfall forest southeastern Nigeria">
+
+                    <img
+                        src="images/ngwo-pine.jpg"
+                        alt="Pine trees at Ngwo Pine Forest in Enugu State"
+                        loading="lazy">
+
+                    <div class="destination-content">
+
+                        <p class="location">Ngwo, Enugu State</p>
+
+                        <h3>Ngwo Pine Forest</h3>
+
+                        <p>
+                            Ngwo Pine Forest offers a scenic natural
+                            environment with tall pine trees, a
+                            limestone cave and a small waterfall.
+                        </p>
+
+                        <span class="destination-type">Forest &amp; Nature</span>
+
+                        <details class="destination-details">
+                            <summary>Learn More</summary>
+
+                            <p>
+                                Located in Ngwo, near Enugu, the forest
+                                is a popular spot for nature lovers
+                                and visitors seeking a quiet outdoor
+                                experience.
+                            </p>
+
+                            <p>
+                                The surrounding landscape provides
+                                opportunities for photography,
+                                sightseeing and appreciating the
+                                natural environment.
+                            </p>
+                        </details>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="show-more-container">
+                <button type="button" id="show-more-destinations" class="button">
+                    Show More Destinations
+                </button>
+            </div>
+
+        </section>
+
+        <section class="suggestion-section">
+
+            <div class="suggestion-container">
+
+                <div class="suggestion-heading">
+
+                    <p class="eyebrow">SHARE YOUR DISCOVERY</p>
+
+                    <h2>Know a Hidden Gem?</h2>
+
+                    <p>
+                        Have you visited a beautiful place in Nigeria
+                        that more people should know about? Suggest it
+                        to ExploreNaija and help others discover it.
+                    </p>
+
+                </div>
+
+                <form id="destination-form" class="suggestion-form">
+
+                    <div class="form-group">
+
+                        <label for="visitor-name">Your Name</label>
+
+                        <input
+                            type="text"
+                            id="visitor-name"
+                            name="visitor-name"
+                            placeholder="Enter your name"
+                            autocomplete="name">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="destination-name">Destination Name</label>
+
+                        <input
+                            type="text"
+                            id="destination-name"
+                            name="destination-name"
+                            placeholder="Name of the destination"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="destination-state">State</label>
+
+                        <select id="destination-state"
+                            name="destination-state"
+                            required>
+
+                            <option value="">Select a state</option>
+                            <option value="Abia">Abia</option>
+                            <option value="Adamawa">Adamawa</option>
+                            <option value="Akwa Ibom">Akwa Ibom</option>
+                            <option value="Anambra">Anambra</option>
+                            <option value="Bauchi">Bauchi</option>
+                            <option value="Bayelsa">Bayelsa</option>
+                            <option value="Benue">Benue</option>
+                            <option value="Borno">Borno</option>
+                            <option value="Cross River">Cross River</option>
+                            <option value="Delta">Delta</option>
+                            <option value="Ebonyi">Ebonyi</option>
+                            <option value="Edo">Edo</option>
+                            <option value="Ekiti">Ekiti</option>
+                            <option value="Enugu">Enugu</option>
+                            <option value="Gombe">Gombe</option>
+                            <option value="Imo">Imo</option>
+                            <option value="Jigawa">Jigawa</option>
+                            <option value="Kaduna">Kaduna</option>
+                            <option value="Kano">Kano</option>
+                            <option value="Katsina">Katsina</option>
+                            <option value="Kebbi">Kebbi</option>
+                            <option value="Kogi">Kogi</option>
+                            <option value="Kwara">Kwara</option>
+                            <option value="Lagos">Lagos</option>
+                            <option value="Nasarawa">Nasarawa</option>
+                            <option value="Niger">Niger</option>
+                            <option value="Ogun">Ogun</option>
+                            <option value="Ondo">Ondo</option>
+                            <option value="Osun">Osun</option>
+                            <option value="Oyo">Oyo</option>
+                            <option value="Plateau">Plateau</option>
+                            <option value="Rivers">Rivers</option>
+                            <option value="Sokoto">Sokoto</option>
+                            <option value="Taraba">Taraba</option>
+                            <option value="Yobe">Yobe</option>
+                            <option value="Zamfara">Zamfara</option>
+                            <option value="Federal Capital Territory">FCT</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="destination-description">
+                            Tell us about the destination
+                        </label>
+
+                        <textarea
+                            id="destination-description"
+                            name="destination-description"
+                            rows="5"
+                            placeholder="Describe the place and what makes it special..."
+                            required></textarea>
+
+                    </div>
+
+                    <button type="submit" class="button">
+                        Submit Suggestion
+                    </button>
+
+                </form>
+
+                <div id="saved-suggestions" class="saved-suggestions">
+
+                    <h3>Your Saved Suggestions</h3>
+
+                    <p id="suggestion-message" aria-live="polite">
+                        You haven't saved any destination suggestions yet.
+                    </p>
+
+                    <ul id="suggestion-list"></ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <div class="footer-container">
+
+            <p>
+                &copy; <span id="current-year"></span>
+                ExploreNaija | Mercy Ani
+            </p>
+
+            <nav class="socialmedia" aria-label="Social media links">
+
+                <a href="https://facebook.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook">
+
+                    <img src="images/facebook.png" alt="">
+
+                </a>
+
+                <a href="https://instagram.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram">
+
+                    <img src="images/instagram.png" alt="">
+
+                </a>
+
+                <a href="https://linkedin.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn">
+
+                    <img src="images/linkedin.png" alt="">
+
+                </a>
+
+            </nav>
+
+            <div class="footer-links">
+                <a href="references.html">References</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

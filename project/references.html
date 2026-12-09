@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ExploreNaija references, information sources and image credits.">
+    <meta name="author" content="Mercy Ani">
+    <title>References | ExploreNaija</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/site.css">
+    <link rel="stylesheet" href="styles/references.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="">
+                <span>ExploreNaija</span>
+            </a>
+
+            <button id="menu-button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="main-nav">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <nav id="main-nav" aria-label="Main navigation">
+
+                <a href="index.html">Home</a>
+
+                <a href="places.html">Hidden Gems</a>
+
+                <a href="culture.html">Food &amp; Culture</a>
+
+                <form id="search-form" class="search-form" role="search">
+
+                    <label for="site-search" class="visually-hidden">
+                        Search ExploreNaija
+                    </label>
+
+                    <input
+                        type="search"
+                        id="site-search"
+                        name="search"
+                        placeholder="Search..."
+                        autocomplete="off"
+                        required>
+
+                    <button type="submit" aria-label="Search">
+                        <span class="search-text">Search</span>
+                        <span class="search-icon" aria-hidden="true">⌕</span>
+                    </button>
+
+                </form>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <section id="search-results" class="search-results" aria-live="polite" hidden>
+    </section>
+
+    <main>
+        <section class="references-intro">
+
+            <p class="eyebrow">CREDITS &amp; ACKNOWLEDGEMENTS</p>
+
+            <h1>References</h1>
+
+            <p>
+                ExploreNaija uses information and visual materials from
+                different sources. This page acknowledges the sources
+                used in developing the website.
+            </p>
+
+        </section>
+
+        <section class="references-content">
+
+            <div class="reference-group">
+
+                <h2>Information Sources</h2>
+
+                <p>
+                    Information about Nigerian destinations, indigenous foods
+                    and cultural heritage will be credited here.
+                </p>
+
+                <ul>
+                    <li>Add the title, author or organisation, and link for each source.</li>
+                    <li>Include sources used to verify destination and cultural information.</li>
+                    <li>Include sources used for descriptions of indigenous foods.</li>
+                </ul>
+
+            </div>
+
+            <div class="reference-group">
+
+                <h2>Image Credits</h2>
+
+                <p>
+                    Images used throughout ExploreNaija will be acknowledged
+                    in this section.
+                </p>
+
+                <ul>
+                    <li>Home page images</li>
+                    <li>Hidden Gems page images</li>
+                    <li>Food &amp; Culture page images</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-container">
+
+            <p>
+                &copy; <span id="current-year"></span>
+                ExploreNaija | Mercy Ani
+            </p>
+
+            <nav class="socialmedia" aria-label="Social media links">
+
+                <a href="https://facebook.com">
+                    <img src="images/facebook.png" alt="Facebook">
+                </a>
+
+                <a href="https://instagram.com">
+                    <img src="images/instagram.png" alt="Instagram">
+                </a>
+
+                <a href="https://linkedin.com">
+                    <img src="images/linkedin.png" alt="LinkedIn">
+                </a>
+
+            </nav>
+
+            <div class="footer-links">
+                <a href="references.html" aria-current="page">References</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

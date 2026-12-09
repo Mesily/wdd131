@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ExploreNaija takes you beyond the familiar to discover Nigeria's hidden destinations, indigenous foods, cultures and heritage.">
+    <meta name="author" content="Mercy Ani">
+    <title>Home | ExploreNaija</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/site.css">
+    <link rel="stylesheet" href="styles/home.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="">
+                <span>ExploreNaija</span>
+            </a>
+
+            <button id="menu-button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="main-nav">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <nav id="main-nav" aria-label="Main navigation">
+
+                <a href="index.html" class="active" aria-current="page">
+                    Home
+                </a>
+
+                <a href="places.html">Hidden Gems</a>
+
+                <a href="culture.html">Food &amp; Culture</a>
+
+                <!-- SEARCH FORM -->
+                <form id="search-form" class="search-form" role="search">
+
+                    <label for="site-search" class="visually-hidden">
+                        Search ExploreNaija
+                    </label>
+
+                    <input
+                        type="search"
+                        id="site-search"
+                        name="search"
+                        placeholder="Search..."
+                        autocomplete="off"
+                        required>
+
+                    <button type="submit" aria-label="Search">
+                        <span class="search-text">Search</span>
+                        <span class="search-icon" aria-hidden="true">⌕</span>
+                    </button>
+
+                </form>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <section id="search-results" class="search-results" aria-live="polite" hidden>
+    </section>
+
+    <main>
+
+        <section class="hero" id="home-hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">EXPLORE THE BEAUTY OF NIGERIA</p>
+
+                <h1>Beyond the Familiar</h1>
+
+                <p class="tagline">
+                    Discover the Nigeria You Haven't Seen.
+                </p>
+
+                <p>
+                    From hidden natural wonders to indigenous delicacies and
+                    vibrant cultural traditions, discover the stories and
+                    places that make Nigeria extraordinary.
+                </p>
+
+                <a href="places.html" class="button">
+                    Start Exploring
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img
+                    src="images/hero.jpg"
+                    alt="Beautiful Nigerian landscape"
+                    fetchpriority="high">
+
+            </div>
+
+        </section>
+
+        <section class="discover" id="discover-nigeria">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">DISCOVER NIGERIA</p>
+
+                <h2>Explore Something Different</h2>
+
+                <p>
+                    There is more to Nigeria than meets the eye.
+                    Explore its hidden destinations, rich food and
+                    fascinating cultural heritage.
+                </p>
+
+            </div>
+
+            <div class="feature-cards">
+
+                <article class="feature-card" id="home-hidden-gems">
+
+                    <img
+                        src="images/place.jpg"
+                        alt="A scenic destination in Nigeria"
+                        loading="lazy">
+
+                    <div class="card-content">
+
+                        <h3>Hidden Gems</h3>
+
+                        <p>
+                            Discover beautiful destinations and lesser-known
+                            places across Nigeria.
+                        </p>
+
+                        <a href="places.html">Explore Places</a>
+
+                    </div>
+
+                </article>
+
+                <article class="feature-card" id="home-indigenous-foods">
+
+                    <img
+                        src="images/food.jpg"
+                        alt="Traditional Nigerian food"
+                        loading="lazy">
+
+                    <div class="card-content">
+
+                        <h3>Indigenous Foods</h3>
+
+                        <p>
+                            Discover traditional dishes and the stories
+                            behind Nigeria's diverse cuisine.
+                        </p>
+
+                        <a href="culture.html#indigenous-foods">
+                            Explore Foods
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="feature-card" id="home-culture-heritage">
+
+                    <img
+                        src="images/culture.jpg"
+                        alt="Nigerian cultural celebration"
+                        loading="lazy">
+
+                    <div class="card-content">
+
+                        <h3>Culture &amp; Heritage</h3>
+
+                        <p>
+                            Experience the traditions, festivals and
+                            heritage that define Nigerian communities.
+                        </p>
+
+                        <a href="culture.html#traditions-heritage">
+                            Explore Culture
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-container">
+
+            <p>
+                &copy; <span id="current-year"></span>
+                ExploreNaija | Mercy Ani
+            </p>
+
+            <!-- SOCIAL MEDIA LINKS -->
+            <nav class="socialmedia" aria-label="Social media links">
+
+                <a href="https://facebook.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook">
+
+                    <img src="images/facebook.png" alt="">
+
+                </a>
+
+                <a href="https://instagram.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram">
+
+                    <img src="images/instagram.png" alt="">
+
+                </a>
+
+                <a href="https://linkedin.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn">
+
+                    <img src="images/linkedin.png" alt="">
+
+                </a>
+
+            </nav>
+            <div class="footer-links">
+
+                <a href="references.html">References</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

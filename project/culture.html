@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Nigeria's indigenous foods, cultural traditions, festivals and heritage through ExploreNaija.">
+    <meta name="author" content="Mercy Ani">
+    <title>Food &amp; Culture | ExploreNaija</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/site.css">
+    <link rel="stylesheet" href="styles/culture.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="">
+                <span>ExploreNaija</span>
+            </a>
+
+            <button id="menu-button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="main-nav">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <!-- Navigation and Search -->
+            <nav id="main-nav" aria-label="Main navigation">
+
+                <a href="index.html">Home</a>
+
+                <a href="places.html">Hidden Gems</a>
+
+                <a href="culture.html" class="active" aria-current="page">
+                    Food &amp; Culture
+                </a>
+
+                <form id="search-form" class="search-form" role="search">
+
+                    <label for="site-search" class="visually-hidden">
+                        Search ExploreNaija
+                    </label>
+
+                    <input
+                        type="search"
+                        id="site-search"
+                        name="search"
+                        placeholder="Search..."
+                        autocomplete="off"
+                        required>
+
+                    <button type="submit" aria-label="Search">
+                        <span class="search-text">Search</span>
+                        <span class="search-icon" aria-hidden="true">⌕</span>
+                    </button>
+
+                </form>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <section id="search-results" class="search-results" aria-live="polite" hidden>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <section class="culture-intro">
+
+            <p class="eyebrow">TASTE THE CULTURE</p>
+
+            <h1>Food, Traditions &amp; Heritage</h1>
+
+            <p>
+                Nigeria's culture is expressed through its food, festivals,
+                traditional practices and the stories passed down through generations.
+                Discover the traditions that make each community unique.
+            </p>
+
+        </section>
+
+        <!-- INDIGENOUS FOODS SECTION -->
+        <section class="culture-section" id="indigenous-foods">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">A TASTE OF NIGERIA</p>
+
+                <h2>Indigenous Nigerian Foods</h2>
+
+                <p>
+                    From the rich soups of the South to the grain-based dishes
+                    of the North, explore local meals and ingredients that
+                    reflect Nigeria's diverse communities.
+                </p>
+
+            </div>
+
+            <div class="culture-cards" id="food-cards">
+
+                <article class="culture-card" id="ukwa"
+                    data-category="food"
+                    data-search-terms="ukwa breadfruit african breadfruit igbo food traditional dish southeastern nigeria">
+
+                    <img
+                        src="images/ukwa.jpg"
+                        alt="A serving of traditional Ukwa made from African breadfruit"
+                        loading="lazy">
+
+                    <div class="culture-card-content">
+
+                        <h3>Ukwa</h3>
+
+                        <p>
+                            A traditional Igbo dish prepared from African breadfruit.
+                            It is enjoyed in different ways, including with palm oil
+                            and local seasonings.
+                        </p>
+
+                        <p class="culture-location">Southeastern Nigeria</p>
+
+                        <details class="recipe-details">
+                            <summary>View Recipe</summary>
+
+                            <h4>Ingredients</h4>
+
+                            <ul>
+                                <li>African breadfruit (ukwa)</li>
+                                <li>Water</li>
+                                <li>Palm oil</li>
+                                <li>Salt and seasoning</li>
+                                <li>Fresh pepper and optional fish</li>
+                                <li>Optional pumpkin leaves or anyu</li>
+                            </ul>
+
+                            <h4>Preparation</h4>
+
+                            <ol>
+                                <li>Sort and wash the breadfruit thoroughly.</li>
+                                <li>Place it in a pot, add water and cook until tender.</li>
+                                <li>Add palm oil, pepper, salt and seasoning.</li>
+                                <li>Add fish if desired and allow the flavours to combine.</li>
+                                <li>Add sliced pumpkin leaves or anyu if desired.</li>
+                                <li>Serve warm.</li>
+                            </ol>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <article class="culture-card" id="okpa"
+                    data-category="food"
+                    data-search-terms="okpa bambara nut pudding flour steamed food enugu traditional southeastern nigeria">
+
+                    <img
+                        src="images/okpa.jpg"
+                        alt="Traditional Okpa wrapped in leaves"
+                        loading="lazy">
+
+                    <div class="culture-card-content">
+
+                        <h3>Okpa</h3>
+
+                        <p>
+                            A popular steamed food made from Bambara nut flour,
+                            commonly wrapped in leaves before cooking.
+                        </p>
+
+                        <p class="culture-location">Enugu and Southeastern Nigeria</p>
+
+                        <details class="recipe-details">
+                            <summary>View Recipe</summary>
+
+                            <h4>Ingredients</h4>
+
+                            <ul>
+                                <li>Okpa (Bambara nut) flour</li>
+                                <li>Palm oil</li>
+                                <li>Warm water</li>
+                                <li>Salt, Pepper and Uziza seed</li>
+                                <li>Seasoning</li>
+                            </ul>
+
+                            <h4>Preparation</h4>
+
+                            <ol>
+                                <li>Mix the flour with palm oil until evenly combined.</li>
+                                <li>Add warm water gradually while stirring to form a smooth mixture.</li>
+                                <li>Add salt, pepper, grinded uziza seedand seasoning.</li>
+                                <li>Pour into clean leaves or suitable heat-safe wrappers.</li>
+                                <li>Steam or boil until firm and cooked through.</li>
+                            </ol>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <article class="culture-card" id="abacha"
+                    data-category="food"
+                    data-search-terms="abacha african salad cassava salad processed cassava igbo traditional food southeastern nigeria">
+
+                    <img
+                        src="images/abacha.jpg"
+                        alt="A plate of traditional Abacha African salad"
+                        loading="lazy">
+
+                    <div class="culture-card-content">
+
+                        <h3>Abacha</h3>
+
+                        <p>
+                            Also known as African salad, this dish is made with
+                            processed cassava and often served with local ingredients.
+                        </p>
+
+                        <p class="culture-location">Southeastern Nigeria</p>
+
+                        <details class="recipe-details">
+                            <summary>View Recipe</summary>
+
+                            <h4>Ingredients</h4>
+
+                            <ul>
+                                <li>Prepared abacha (dried cassava flakes)</li>
+                                <li>Palm oil</li>
+                                <li>Potash water, traditionally used in preparation</li>
+                                <li>Ground crayfish</li>
+                                <li>Fresh pepper, onions and salt</li>
+                                <li>Ugba (oil bean), garden egg and optional fish</li>
+                            </ul>
+
+                            <h4>Preparation</h4>
+
+                            <ol>
+                                <li>Soak the abacha in warm water until soft, then drain.</li>
+                                <li>Prepare the palm oil mixture using the traditional method.</li>
+                                <li>Add crayfish, pepper, salt and other seasonings.</li>
+                                <li>Mix in the abacha and prepared ugba.</li>
+                                <li>Garnish with onions, garden egg and fish if desired.</li>
+                            </ol>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                 <article class="culture-card additional-food" id="ekpang-nkukwo"
+                    data-category="food"
+                    data-search-terms="ekpang nkukwo cocoyam grated cocoyam traditional dish cross river akwa ibom niger delta">
+
+                    <img
+                        src="images/ekpang-nkukwo.jpg"
+                        alt="A serving of Ekpang Nkukwo"
+                        loading="lazy">
+
+                    <div class="culture-card-content">
+
+                        <h3>Ekpang Nkukwo</h3>
+
+                        <p>
+                            A traditional dish prepared with grated cocoyam,
+                            wrapped in leaves and cooked with palm oil and other ingredients.
+                        </p>
+
+                        <p class="culture-location">Cross River and Akwa Ibom</p>
+
+                        <details class="recipe-details">
+                            <summary>View Recipe</summary>
+
+                            <h4>Ingredients</h4>
+
+                            <ul>
+                                <li>Grated cocoyam</li>
+                                <li>Cocoyam leaves or suitable wrapping leaves</li>
+                                <li>Palm oil</li>
+                                <li>Crayfish and pepper</li>
+                                <li>Seasoning and salt</li>
+                                <li>Fish, meat or periwinkle (optional)</li>
+                            </ul>
+
+                            <h4>Preparation</h4>
+
+                            <ol>
+                                <li>Peel and grate the cocoyam.</li>
+                                <li>Wrap small portions in prepared leaves.</li>
+                                <li>Arrange the wrapped portions in a pot.</li>
+                                <li>Add water, palm oil, crayfish, pepper and seasonings.</li>
+                                <li>Add your choice of protein and cook until the cocoyam is tender.</li>
+                            </ol>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <article class="culture-card additional-food" id="edikang-ikong"
+                    data-category="food"
+                    data-search-terms="edikang ikong vegetable soup waterleaf fluted pumpkin ugu akwa ibom cross river south south nigeria">
+
+                    <img
+                        src="images/edikang-ikong.jpg"
+                        alt="A bowl of Edikang Ikong vegetable soup"
+                        loading="lazy">
+
+                    <div class="culture-card-content">
+
+                        <h3>Edikang Ikong</h3>
+
+                        <p>
+                            A rich vegetable soup made with fluted pumpkin leaves
+                            and waterleaf, often prepared with assorted meat and seafood.
+                        </p>
+
+                        <p class="culture-location">Akwa Ibom and Cross River</p>
+
+                        <details class="recipe-details">
+                            <summary>View Recipe</summary>
+
+                            <h4>Ingredients</h4>
+
+                            <ul>
+                                <li>Fluted pumpkin leaves (ugu)</li>
+                                <li>Waterleaf</li>
+                                <li>Palm oil</li>
+                                <li>Assorted meat or fish</li>
+                                <li>Crayfish, pepper and seasoning</li>
+                                <li>Salt</li>
+                            </ul>
+
+                            <h4>Preparation</h4>
+
+                            <ol>
+                                <li>Wash and slice the vegetables separately.</li>
+                                <li>Cook the meat or fish with seasoning until tender.</li>
+                                <li>Add palm oil, crayfish and pepper.</li>
+                                <li>Add the waterleaf and allow it to soften.</li>
+                                <li>Add the fluted pumpkin leaves and cook briefly until done.</li>
+                                <li>Serve with a preferred swallow.</li>
+                            </ol>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <article class="culture-card additional-food" id="banga-soup"
+                    data-category="food"
+                    data-search-terms="banga soup palm nut soup delta urhobo itsekiri niger delta south south nigeria">
+
+                    <img
+                        src="images/banga-soup.jpg"
+                        alt="A bowl of Nigerian Banga palm nut soup"
+                        loading="lazy">
+
+                    <div class="culture-card-content">
+
+                        <h3>Banga Soup</h3>
+
+                        <p>
+                            A palm-fruit-based soup known for its rich flavour
+                            and traditional spices. It is enjoyed in several
+                            Niger Delta communities.
+                        </p>
+
+                        <p class="culture-location">Delta and Niger Delta</p>
+
+                        <details class="recipe-details">
+                            <summary>View Recipe</summary>
+
+                            <h4>Ingredients</h4>
+
+                            <ul>
+                                <li>Palm fruit extract</li>
+                                <li>Fresh fish or meat</li>
+                                <li>Banga spices</li>
+                                <li>Crayfish and pepper</li>
+                                <li>Seasoning and salt</li>
+                                <li>Fresh scent leaves or other local herbs</li>
+                            </ul>
+
+                            <h4>Preparation</h4>
+
+                            <ol>
+                                <li>Prepare the palm fruit extract.</li>
+                                <li>Cook the extract until it begins to thicken.</li>
+                                <li>Add fish or meat, crayfish, pepper and seasoning.</li>
+                                <li>Add the traditional Banga spices.</li>
+                                <li>Allow the soup to simmer until the ingredients are cooked.</li>
+                                <li>Add fresh herbs towards the end and serve.</li>
+                            </ol>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <article class="culture-card additional-food" id="tuwo-shinkafa"
+                    data-category="food"
+                    data-search-terms="tuwo shinkafa rice swallow northern nigeria hausa food">
+
+                    <img
+                        src="images/tuwo-shinkafa.jpg"
+                        alt="Tuwo Shinkafa rice swallow served with soup"
+                        loading="lazy">
+
+                    <div class="culture-card-content">
+
+                        <h3>Tuwo Shinkafa</h3>
+
+                        <p>
+                            A soft rice-based swallow commonly served with soups
+                            such as Miyan Taushe and other northern Nigerian soups.
+                        </p>
+
+                        <p class="culture-location">Northern Nigeria</p>
+
+                        <details class="recipe-details">
+                            <summary>View Recipe</summary>
+
+                            <h4>Ingredients</h4>
+
+                            <ul>
+                                <li>Soft or broken rice</li>
+                                <li>Water</li>
+                            </ul>
+
+                            <h4>Preparation</h4>
+
+                            <ol>
+                                <li>Wash the rice thoroughly.</li>
+                                <li>Cook it in water until very soft.</li>
+                                <li>Mash the cooked rice with a wooden spoon or turning stick.</li>
+                                <li>Continue stirring until it forms a smooth, firm dough.</li>
+                                <li>Serve with a preferred soup.</li>
+                            </ol>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <article class="culture-card additional-food" id="masa"
+                    data-category="food"
+                    data-search-terms="masa waina rice cake fermented rice northern hausa nigeria">
+
+                    <img
+                        src="images/masa.jpg"
+                        alt="Traditional Nigerian Masa rice cakes"
+                        loading="lazy">
+
+                    <div class="culture-card-content">
+
+                        <h3>Masa (Waina)</h3>
+
+                        <p>
+                            Soft, round rice cakes made from fermented rice batter.
+                            They are popular in northern Nigerian food culture.
+                        </p>
+
+                        <p class="culture-location">Northern Nigeria</p>
+
+                        <details class="recipe-details">
+                            <summary>View Recipe</summary>
+
+                            <h4>Ingredients</h4>
+
+                            <ul>
+                                <li>Rice</li>
+                                <li>Cooked rice for blending</li>
+                                <li>Yeast or a fermented starter</li>
+                                <li>Sugar and salt</li>
+                                <li>Oil for cooking</li>
+                            </ul>
+
+                            <h4>Preparation</h4>
+
+                            <ol>
+                                <li>Soak rice until soft, then blend into a smooth batter.</li>
+                                <li>Mix in a little cooked rice and the fermentation starter.</li>
+                                <li>Allow the batter to ferment until slightly risen.</li>
+                                <li>Add salt and sugar to taste.</li>
+                                <li>Cook small portions in a masa pan or suitable pan until golden and cooked through.</li>
+                            </ol>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <article class="culture-card additional-food" id="miyan-taushe"
+                    data-category="food"
+                    data-search-terms="miyan taushe pumpkin soup groundnut northern nigeria hausa food">
+
+                    <img
+                        src="images/miyan-taushe.jpg"
+                        alt="A bowl of Miyan Taushe pumpkin soup"
+                        loading="lazy">
+
+                    <div class="culture-card-content">
+
+                        <h3>Miyan Taushe</h3>
+
+                        <p>
+                            A flavourful pumpkin-based soup prepared with groundnuts,
+                            spices and often meat or fish. It is enjoyed in northern Nigeria.
+                        </p>
+
+                        <p class="culture-location">Northern Nigeria</p>
+
+                        <details class="recipe-details">
+                            <summary>View Recipe</summary>
+
+                            <h4>Ingredients</h4>
+
+                            <ul>
+                                <li>Pumpkin or squash</li>
+                                <li>Groundnut paste</li>
+                                <li>Tomatoes and onions</li>
+                                <li>Fresh pepper</li>
+                                <li>Meat or fish</li>
+                                <li>Seasoning and salt</li>
+                            </ul>
+
+                            <h4>Preparation</h4>
+
+                            <ol>
+                                <li>Peel and cook the pumpkin until soft, then mash it.</li>
+                                <li>Cook the meat or fish with seasoning.</li>
+                                <li>Add tomatoes, onions and pepper.</li>
+                                <li>Stir in the pumpkin and groundnut paste.</li>
+                                <li>Add water as needed and simmer until the soup thickens.</li>
+                                <li>Serve with a preferred swallow.</li>
+                            </ol>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <article class="culture-card additional-food" id="amala-ewedu"
+                    data-category="food"
+                    data-search-terms="amala ewedu yam flour jute leaves yoruba southwest nigeria food">
+
+                    <img
+                        src="images/amala-ewedu.jpg"
+                        alt="Amala served with Ewedu soup and stew"
+                        loading="lazy">
+
+                    <div class="culture-card-content">
+
+                        <h3>Amala and Ewedu</h3>
+
+                        <p>
+                            A well-known Yoruba meal combining amala, a swallow
+                            made from yam flour, with smooth jute-leaf soup.
+                        </p>
+
+                        <p class="culture-location">Southwestern Nigeria</p>
+
+                        <details class="recipe-details">
+                            <summary>View Recipe</summary>
+
+                            <h4>Ingredients</h4>
+
+                            <ul>
+                                <li>Yam flour (elubo)</li>
+                                <li>Water</li>
+                                <li>Fresh jute leaves (ewedu)</li>
+                                <li>Locust beans (iru)</li>
+                                <li>Salt and optional ground crayfish</li>
+                            </ul>
+
+                            <h4>Preparation</h4>
+
+                            <ol>
+                                <li>Bring water to a boil and gradually add yam flour.</li>
+                                <li>Stir continuously until smooth and firm to make amala.</li>
+                                <li>Wash the jute leaves and cook briefly with a little water.</li>
+                                <li>Blend or beat the leaves until smooth and slightly slippery.</li>
+                                <li>Add locust beans, salt and optional crayfish.</li>
+                                <li>Serve the ewedu with amala and stew.</li>
+                            </ol>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <article class="culture-card additional-food" id="ofada-rice"
+                    data-category="food"
+                    data-search-terms="ofada rice local rice ayamase designer stew southwestern nigeria yoruba food">
+
+                    <img
+                        src="images/ofada-rice.jpg"
+                        alt="Ofada rice served with traditional pepper sauce"
+                        loading="lazy">
+
+                    <div class="culture-card-content">
+
+                        <h3>Ofada Rice</h3>
+
+                        <p>
+                            A locally grown rice variety commonly served with
+                            a rich pepper sauce known as ayamase or designer stew.
+                        </p>
+
+                        <p class="culture-location">Southwestern Nigeria</p>
+
+                        <details class="recipe-details">
+                            <summary>View Recipe</summary>
+
+                            <h4>Ingredients</h4>
+
+                            <ul>
+                                <li>Ofada rice</li>
+                                <li>Water and salt</li>
+                                <li>Green peppers and onions</li>
+                                <li>Palm oil</li>
+                                <li>Locust beans (iru)</li>
+                                <li>Assorted meat or boiled eggs</li>
+                            </ul>
+
+                            <h4>Preparation</h4>
+
+                            <ol>
+                                <li>Sort and wash the rice thoroughly.</li>
+                                <li>Cook in water until tender, then drain if necessary.</li>
+                                <li>Prepare the pepper sauce by blending the peppers and onions.</li>
+                                <li>Heat palm oil using a suitable cooking method.</li>
+                                <li>Add the pepper mixture, locust beans and seasoning.</li>
+                                <li>Add cooked meat or eggs and simmer until the sauce is ready.</li>
+                                <li>Serve with fried plantain or dodo if desired.</li>
+                            </ol>
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <article class="culture-card additional-food" id="acha-porridge"
+                    data-category="food"
+                    data-search-terms="acha fonio porridge hungry rice plateau central nigeria traditional food">
+
+                    <img
+                        src="images/acha-porridge.jpg"
+                        alt="A traditional meal prepared with cooked Acha grains"
+                        loading="lazy">
+
+                    <div class="culture-card-content">
+
+                        <h3>Acha Porridge</h3>
+
+                        <p>
+                            A nourishing dish made from acha, also known as fonio
+                            or hungry rice, a traditional grain grown in parts of Nigeria.
+                        </p>
+
+                        <p class="culture-location">Plateau and parts of North Central Nigeria</p>
+
+                        <details class="recipe-details">
+                            <summary>View Recipe</summary>
+
+                            <h4>Ingredients</h4>
+
+                            <ul>
+                                <li>Acha (fonio)</li>
+                                <li>Water or stock</li>
+                                <li>Onions and fresh pepper</li>
+                                <li>Vegetables</li>
+                                <li>Oil, salt and seasoning</li>
+                                <li>Fish or meat (optional)</li>
+                            </ul>
+
+                            <h4>Preparation</h4>
+
+                            <ol>
+                                <li>Pick and rinse the acha carefully to remove sand and dirt.</li>
+                                <li>Cook the grain with water or stock until tender.</li>
+                                <li>Add onions, pepper, salt and seasoning.</li>
+                                <li>Add vegetables and optional fish or meat.</li>
+                                <li>Allow the mixture to cook until the grains are soft.</li>
+                                <li>Serve warm.</li>
+                            </ol>
+                        </details>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="show-more-container">
+
+                <button type="button" id="show-more-foods" class="button">
+                    Show More Foods
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Traditions and Heritage Section-->
+        <section class="traditions-section" id="traditions-heritage">
+    <div class="section-heading">
+        <p class="eyebrow">MORE THAN FOOD</p>
+        <h2>Traditions &amp; Heritage</h2>
+        <p>
+            Explore festivals that celebrate Nigeria's history, identity,
+            beliefs and community life across different regions.
+        </p>
+    </div>
+
+    <div class="tradition-cards">
+
+        <article class="tradition-card" id="new-yam-festival">
+            <img src="images/new-yam-festival.jpg"
+                 alt="An Igbo community leader cutting a new yam during a harvest festival"
+                 loading="lazy">
+            <div class="tradition-card-content">
+                <p class="eyebrow">SOUTHEAST NIGERIA</p>
+                <h3>New Yam Festival</h3>
+                <p>
+                    The New Yam Festival, known in many Igbo communities as
+                    Iri Ji or Iwa Ji, marks the beginning of the new yam
+                    harvest. It is a time for thanksgiving, traditional
+                    ceremonies, music, dance and community celebrations.
+                </p>
+                <details class="tradition-details">
+                    <summary>Learn More</summary>
+                    <p>
+                        Yam is an important crop and cultural symbol in many
+                        Igbo communities. During the celebration, the new
+                        harvest is presented and blessed before people begin
+                        eating the season's yam. The festival also brings
+                        families and community members together to honour
+                        their heritage.
+                    </p>
+                </details>
+            </div>
+        </article>
+
+        <article class="tradition-card" id="durbar-festival">
+            <img src="images/durbar-festival.jpg"
+                 alt="Horsemen in traditional attire taking part in a Northern Nigerian Durbar"
+                 loading="lazy">
+            <div class="tradition-card-content">
+                <p class="eyebrow">NORTHERN NIGERIA</p>
+                <h3>Durbar Festival</h3>
+                <p>
+                    Durbar is a colourful cultural and equestrian celebration
+                    held in several Northern Nigerian cities. It features
+                    decorated horses, traditional regalia, music and
+                    processions that showcase the region's heritage.
+                </p>
+                <details class="tradition-details">
+                    <summary>Learn More</summary>
+                    <p>
+                        Durbar celebrations are commonly associated with
+                        Eid festivities. Horse riders and groups gather in
+                        grand processions to pay homage to traditional rulers.
+                        The event reflects the history, pageantry and
+                        cultural traditions of Northern Nigerian emirates.
+                    </p>
+                </details>
+            </div>
+        </article>
+
+        <article class="tradition-card" id="ojude-oba-festival">
+            <img src="images/ojude-oba-festival.jpg"
+                 alt="Participants dressed in colourful traditional outfits at the Ojude Oba Festival"
+                 loading="lazy">
+            <div class="tradition-card-content">
+                <p class="eyebrow">IJEBU-ODE, WESTERN NIGERIA</p>
+                <h3>Ojude Oba Festival</h3>
+                <p>
+                    Ojude Oba is a major annual celebration of the Ijebu
+                    people. It brings together families and age-grade groups
+                    known as Regberegbe in colourful displays of Yoruba
+                    culture, fashion, music and horsemanship.
+                </p>
+                <details class="tradition-details">
+                    <summary>Learn More</summary>
+                    <p>
+                        Celebrated in Ijebu-Ode after Eid-el-Kabir, the
+                        festival is an occasion for the Ijebu people to pay
+                        homage to the Awujale, their traditional ruler.
+                        Its processions and elaborate attire make it one of
+                        Ogun State's best-known cultural celebrations.
+                    </p>
+                </details>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-container">
+
+            <p>
+                &copy; <span id="current-year"></span>
+                ExploreNaija | Mercy Ani
+            </p>
+
+            <nav class="socialmedia" aria-label="Social media links">
+
+                <a href="https://facebook.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook">
+
+                    <img src="images/facebook.png" alt="">
+
+                </a>
+
+                <a href="https://instagram.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram">
+
+                    <img src="images/instagram.png" alt="">
+
+                </a>
+
+                <a href="https://linkedin.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn">
+
+                    <img src="images/linkedin.png" alt="">
+
+                </a>
+
+            </nav>
+
+            <div class="footer-links">
+                <a href="references.html">References</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

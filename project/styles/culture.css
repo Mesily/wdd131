@@ -1,0 +1,303 @@
+/* =================================
+   Introduction
+================================= */
+
+.culture-intro {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 65px 5%;
+}
+
+.culture-intro .eyebrow {
+    color: var(--accent-color);
+}
+
+.culture-intro h1 {
+    font-size: 2.5rem;
+    margin: 12px 0;
+}
+
+.culture-intro > p:last-child {
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   Main content
+================================= */
+
+.culture-section,
+.traditions-section {
+    padding: 60px 5%;
+}
+
+.culture-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.culture-card {
+    background-color: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.culture-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.culture-card-content {
+    padding: 20px;
+}
+
+.culture-card-content h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.culture-card-content p {
+    line-height: 1.6;
+}
+
+.culture-location {
+    color: var(--secondary-color);
+    font-weight: 700;
+    margin-top: 12px;
+    font-size: 0.9rem;
+}
+
+
+/* =================================
+   Recipe info
+================================= */
+
+.recipe-details {
+    margin-top: 18px;
+    padding-top: 12px;
+    border-top: 1px solid #E0E5E2;
+}
+
+.recipe-details summary {
+    color: var(--primary-color);
+    font-weight: 700;
+    cursor: pointer;
+    padding: 5px 0;
+}
+
+.recipe-details summary:hover {
+    color: var(--secondary-color);
+}
+
+.recipe-details summary:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+.recipe-details[open] summary {
+    margin-bottom: 15px;
+}
+
+.recipe-details h4 {
+    color: var(--primary-color);
+    font-size: 1rem;
+    margin: 15px 0 8px;
+}
+
+.recipe-details ul,
+.recipe-details ol {
+    padding-left: 22px;
+    margin-bottom: 15px;
+}
+
+.recipe-details li {
+    line-height: 1.6;
+    margin-bottom: 6px;
+}
+
+.recipe-details li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =================================
+  Show more button
+================================= */
+
+.show-more-container {
+    display: flex;
+    justify-content: center;
+    margin: 35px auto 10px;
+}
+
+
+/* =================================
+   Traditions Section
+================================= */
+
+.traditions-section {
+    background-color: var(--background-color);
+}
+
+.tradition-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.tradition-content img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.tradition-content h3 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.tradition-content p {
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+/* Traditions and Heritage Cards */
+
+.tradition-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.tradition-card {
+    background-color: var(--white-color);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.tradition-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.tradition-card-content {
+    padding: 20px;
+}
+
+.tradition-card-content h3 {
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+.tradition-card-content p {
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.tradition-details {
+    border-top: 1px solid var(--accent-color);
+    padding-top: 12px;
+    margin-top: 15px;
+}
+
+.tradition-details summary {
+    color: var(--primary-color);
+    font-weight: 700;
+    cursor: pointer;
+    padding: 5px 0;
+}
+
+.tradition-details summary:hover,
+.tradition-details summary:focus-visible {
+    color: var(--secondary-color);
+}
+
+.tradition-details p {
+    margin-top: 12px;
+}
+
+/* Tablet */
+@media screen and (max-width: 950px) {
+    .tradition-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 700px) {
+    .tradition-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .tradition-card img {
+        height: 220px;
+    }
+}
+
+
+/* =================================
+   Culture- Tablet screen
+================================= */
+
+@media screen and (min-width: 701px) and (max-width: 950px) {
+
+    .culture-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =================================
+   Culture- Mobile screen
+================================= */
+
+@media screen and (max-width: 700px) {
+
+    .culture-intro {
+        padding: 45px 5%;
+    }
+
+    .culture-intro h1 {
+        font-size: 2rem;
+    }
+
+    .culture-section,
+    .traditions-section {
+        padding: 40px 5%;
+    }
+
+    .culture-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .culture-card img {
+        height: 220px;
+    }
+
+    .tradition-content {
+        grid-template-columns: 1fr;
+    }
+
+    .tradition-content img {
+        height: 240px;
+    }
+
+}
